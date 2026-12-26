@@ -26,7 +26,7 @@ Built with a modular architecture and scalable development practices, FlowChat f
 
 | Features | Onboarding Complete |
 |:---:|:---:|
-| ![Complete](screenshots/onboarding/onboarding_complete.jpg) | ![Language Selection](screenshots/onboarding/language_selection.jpg)|
+| ![Complete](screenshots/onboarding/onboarding_complete.jpg) | ![Language Selection](screenshots/onboarding/language_selection.jpg) |
 
 ---
 
