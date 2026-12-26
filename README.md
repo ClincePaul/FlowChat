@@ -16,71 +16,58 @@ The application brings together real-time messaging, group conversations, audio 
 
 Built with a modular architecture and scalable development practices, FlowChat focuses on delivering a smooth, consistent, and intuitive user experience.
 
-
 ## Screenshots
 
-### App Overview
+#### App Overview
 
-<table>
-<tr>
-<td align="center"><b>Login</b></td>
-<td align="center"><b>Registration</b></td>
-<td align="center"><b>Email Verification</b></td>
-<td align="center"><b>Profile Details</b></td>
-</tr>
-<tr>
-<td><img src="screenshots/app_overview/login.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/registration.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/email_verification.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/profile_details.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-</tr>
-<tr>
-<td align="center"><b>Language Selection</b></td>
-<td align="center"><b>Storage Settings</b></td>
-<td align="center"><b>File Storage</b></td>
-<td align="center"><b>Image Storage</b></td>
-</tr>
-<tr>
-<td><img src="screenshots/app_overview/language_selection.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/storage_settings.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/file_storage.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/image_storage.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-</tr>
-</table>
+\<table width="100%">
+\<tr>
+\<th width="25%">Login\</th>
+\<th width="25%">Registration\</th>
+\<th width="25%">Email Verification\</th>
+\<th width="25%">Profile Details\</th>
+\</tr>
+\<tr>
+\<td>\<img src="screenshots/app_overview/login.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/registration.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/email_verification.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/profile_details.jpg" width="100%" height="260" />\</td>
+\</tr>
+\<tr>
+\<th>Language Selection\</th>
+\<th>Storage Settings\</th>
+\<th>File Storage\</th>
+\<th>Image Storage\</th>
+\</tr>
+\<tr>
+\<td>\<img src="screenshots/app_overview/language_selection.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/storage_settings.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/file_storage.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/image_storage.jpg" width="100%" height="260" />\</td>
+\</tr>
+\</table>
 
-### Image Editing & Conversion
+#### Image Editing & Conversion
 
-<table>
-<tr>
-<td align="center"><b>Image Editing Tools</b></td>
-<td align="center"><b>Image Filters</b></td>
-<td align="center"><b>Image Converter</b></td>
-<td align="center"><b>Image to Text</b></td>
-</tr>
-<tr>
-<td><img src="screenshots/app_overview/img_editing_tools.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/img_52.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/img_converter.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/img_to_txt_converter.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-</tr>
-</table>
+\<table width="100%"> \<tr> \<th width="25%">Image Editing Tools\</th> \<th width="25%">Image Filters\</th> \<th width="25%">Image Converter\</th> \<th width="25%">Image to Text\</th> \</tr> \<tr> \<td>\<img src="screenshots/app_overview/img_editing_tools.jpg" width="100%" height="260" />\</td> \<td>\<img src="screenshots/app_overview/img_52.jpg" width="100%" height="260" />\</td> \<td>\<img src="screenshots/app_overview/img_converter.jpg" width="100%" height="260" />\</td> \<td>\<img src="screenshots/app_overview/img_to_txt_converter.jpg" width="100%" height="260" />\</td> \</tr> \</table>
 
-### Audio Editing & Conversion
+#### Audio Editing & Conversion
 
-<table>
-<tr>
-<td align="center"><b>Audio Storage</b></td>
-<td align="center"><b>Audio Editor</b></td>
-<td align="center"><b>Audio Converter</b></td>
-<td align="center"><b>Audio Merging</b></td>
-</tr>
-<tr>
-<td><img src="screenshots/app_overview/audio_storage.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/audio_editor.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/audio_converter.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-<td><img src="screenshots/app_overview/audio_merging.jpg" width="100%" height="260" style="object-fit:contain;"></td>
-</tr>
-</table>
+\<table width="100%">
+\<tr>
+\<th width="25%">Audio Storage\</th>
+\<th width="25%">Audio Editor\</th>
+\<th width="25%">Audio Converter\</th>
+\<th width="25%">Audio Merging\</th>
+\</tr>
+\<tr>
+\<td>\<img src="screenshots/app_overview/audio_storage.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/audio_editor.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/audio_converter.jpg" width="100%" height="260" />\</td>
+\<td>\<img src="screenshots/app_overview/audio_merging.jpg" width="100%" height="260" />\</td>
+\</tr>
+\</table>
+
 
 ---
 
