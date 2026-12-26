@@ -45,10 +45,6 @@ Built with a modular architecture and scalable development practices, FlowChat f
 
 ### Communication
 
-## Key Features
-
-### Communication
-
 - One-to-one messaging.
 - Group conversations and messaging.
 - Image, video, audio, and document sharing.
