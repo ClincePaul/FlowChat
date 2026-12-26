@@ -19,7 +19,7 @@ Built with a modular architecture and scalable development practices, FlowChat f
 
 #### App Overview
 
-| Login | Registration | Email Verification | Profile Details |
+| <sub>Login</sub> | <sub>Registration</sub> | <sub>Email Verification</sub> | <sub>Profile Details</sub> |
 |:---:|:---:|:---:|:---:|
 | <img src="screenshots/app_overview/login.jpg" width="180"> | <img src="screenshots/app_overview/registration.jpg" width="180"> | <img src="screenshots/app_overview/email_verification.jpg" width="180"> | <img src="screenshots/app_overview/profile_details.jpg" width="180"> |
 
