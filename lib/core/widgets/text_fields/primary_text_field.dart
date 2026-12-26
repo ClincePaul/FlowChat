@@ -1,4 +1,4 @@
-import 'package:flowchat/theme/App_widgets_theme.dart';
+import 'package:flowchat/theme/app_widgets_theme.dart';
 import 'package:flowchat/theme/base/app_colors.dart';
 import 'package:flowchat/theme/base/app_icon_sizes.dart';
 import 'package:flowchat/theme/base/app_padding.dart';

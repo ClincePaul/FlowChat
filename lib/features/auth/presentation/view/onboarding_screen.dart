@@ -2,7 +2,7 @@ import 'package:flowchat/features/auth/presentation/providers/onboard_provider.d
 import 'package:flowchat/features/auth/presentation/widgets/onboarding/onboarding_actions.dart';
 import 'package:flowchat/features/auth/presentation/widgets/onboarding/onboarding_indicator.dart';
 import 'package:flowchat/features/auth/presentation/widgets/onboarding/onboarding_pager.dart';
-import 'package:flowchat/theme/App_widgets_theme.dart';
+import 'package:flowchat/theme/app_widgets_theme.dart';
 import 'package:flowchat/theme/base/app_spacing.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
