@@ -11,7 +11,7 @@ class CollectionVideosScreen extends StatefulWidget {
 class _CollectionVideosScreenState extends State<CollectionVideosScreen> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return const Scaffold(
       appBar: ImgPreviewAppbar(),
       body: SingleChildScrollView(child: Column(children: [
             

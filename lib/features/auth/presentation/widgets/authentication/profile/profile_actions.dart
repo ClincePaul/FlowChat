@@ -42,7 +42,6 @@
 
 //below is for audio=-===========================================================================
 import 'dart:io';
-import 'package:flowchat/core/utils/tr.dart';
 import 'package:flowchat/core/widgets/buttons/primary_button.dart';
 import 'package:flowchat/routes/route_paths.dart';
 import 'package:flowchat/theme/base/app_spacing.dart';

@@ -45,8 +45,8 @@ class _MediaCompressorScreenState extends ConsumerState<MediaCompressorScreen> {
   @override
   Widget build(BuildContext context) {
     final bgColor = AppThemeColors.collectionScreenBgColor(context);
-    final cardColor = AppThemeColors.cardColor(context);
-    final iconColor = AppThemeColors.drawToolShapeIconColor(context);
+    // final cardColor = AppThemeColors.cardColor(context);
+    // final iconColor = AppThemeColors.drawToolShapeIconColor(context);
     final mediaInfo = ref.watch(mediaCompressorInfoViewmodelProvider);
     return Scaffold(
       backgroundColor: bgColor,
