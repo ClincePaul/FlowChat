@@ -18,16 +18,33 @@ Built with a modular architecture and scalable development practices, FlowChat f
 
 ## Screenshots
 
-### Onboarding Experience
+### App Overview
 
-| Welcome Screen | Privacy | Features |
+| Welcome & Authentication | Registration | Email Verification |
 |:---:|:---:|:---:|
-| ![Welcome](screenshots/onboarding/onboarding_welcome.jpg) | ![Privacy](screenshots/onboarding/onboarding_Privacy.jpg) | ![Features](screenshots/onboarding/onboarding_features.jpg) |
+| ![Login](screenshots/app_overview/login.jpg) | ![Registration](screenshots/app_overview/registration.jpg) | ![Email Verification](screenshots/app_overview/email_verification.jpg) |
 
-| Onboarding Complete | Language Selection |
-|:---:|:---:|
-| ![Complete](screenshots/onboarding/onboarding_complete.jpg) | ![Language Selection](screenshots/onboarding/language_selection.jpg) |
+| Profile Details | Language Selection | Storage Settings |
+|:---:|:---:|:---:|
+| ![Profile Details](screenshots/app_overview/profile_details.jpg) | ![Language Selection](screenshots/app_overview/language_selection.jpg) | ![Storage Settings](screenshots/app_overview/storage_settings.jpg) |
 
+### File Management & Storage
+
+| File Storage | Image Storage | Audio Storage |
+|:---:|:---:|:---:|
+| ![File Storage](screenshots/app_overview/file_storage.jpg) | ![Image Storage](screenshots/app_overview/image_storage.jpg) | ![Audio Storage](screenshots/app_overview/audio_storage.jpg) |
+
+### Image Editing & Conversion
+
+| Image Editing Tools | Image Converter | Image to Text |
+|:---:|:---:|:---:|
+| ![Image Editing](screenshots/app_overview/img_editing_tools.jpg) | ![Image Converter](screenshots/app_overview/img_converter.jpg) | ![Image to Text](screenshots/app_overview/img_to_txt_converter.jpg) |
+
+### Audio Editing & Conversion
+
+| Audio Editor | Audio Converter | Audio Merging |
+|:---:|:---:|:---:|
+| ![Audio Editor](screenshots/app_overview/audio_editor.jpg) | ![Audio Converter](screenshots/app_overview/audio_converter.jpg) | ![Audio Merging](screenshots/app_overview/audio_merging.jpg) |
 ---
 
 ## Key Features
