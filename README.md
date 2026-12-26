@@ -155,23 +155,14 @@ FlowChat/
 │   │   │   ├── firestore_service.dart
 │   │   │   ├── network_info.dart
 │   │   │   ├── secure_storage_service.dart
-│   │   │   ├── hive_service.dart
 │   │   │   ├── sqlite_service.dart
 │   │   │   ├── shared_preferences_service.dart
 │   │   │   ├── device_info_service.dart
 │   │   │   ├── permission_service.dart
 │   │   │   ├── notification_service.dart
-│   │   │   ├── logger_service.dart
 │   │   │   └── file_service.dart
 │   │   │
 │   │   ├── state/                     // GLOBAL RIVERPOD PROVIDERS
-│   │   │   ├── auth/
-│   │   │   │   ├── auth_state.dart
-│   │   │   │   └── auth_notifier.dart
-│   │   │   │
-│   │   │   ├── chat/
-│   │   │   │   ├── chat_overview_state.dart
-│   │   │   │   └── chat_overview_notifier.dart
 │   │   │   │
 │   │   │   ├── theme/
 │   │   │   │   └── theme_provider.dart
@@ -336,20 +327,6 @@ FlowChat/
 │   │           └── local_widgets/
 │   │
 │   │
-│   ├── di/                            // DEPENDENCY INJECTION
-│   │   ├── injection_container.dart
-│   │   ├── core_di.dart
-│   │   ├── auth_di.dart
-│   │   ├── onboarding_di.dart
-│   │   ├── messaging_di.dart
-│   │   ├── groups_di.dart
-│   │   ├── calls_di.dart
-│   │   ├── meetings_di.dart
-│   │   ├── storage_di.dart
-│   │   ├── media_di.dart
-│   │   └── settings_di.dart
-│   │
-│   │
 │   ├── routes/
 │   │   ├── app_routes.dart
 │   │   ├── app_router.dart
@@ -366,12 +343,6 @@ FlowChat/
 │   │   │   ├── app_shadows.dart
 │   │   │   └── app_elevations.dart
 │   │   │
-│   │   ├── components/
-│   │   │   ├── button_theme.dart
-│   │   │   ├── input_theme.dart
-│   │   │   ├── card_theme.dart
-│   │   │   ├── appbar_theme.dart
-│   │   │   └── bottomnav_theme.dart
 │   │   │
 │   │   ├── animations/
 │   │   │   └── app_animations.dart
@@ -399,16 +370,6 @@ FlowChat/
 │       ├── audio_storage.jpg
 │       ├── email_verification.jpg
 │       ├── file_storage.jpg
-│       ├── image_storage.jpg
-│       ├── img_52.jpg
-│       ├── img_converter.jpg
-│       ├── img_editing_tools.jpg
-│       ├── img_to_txt_converter.jpg
-│       ├── language_selection.jpg
-│       ├── login.jpg
-│       ├── profile_details.jpg
-│       ├── registration.jpg
-│       └── storage_settings.jpg
 │
 │
 ├── android/
@@ -468,18 +429,18 @@ flutter run
 &#x20; <strong>Clince Paul</strong>
 &#x20; <br/>
 &#x20; Flutter Developer | Mobile Application Developer
-&#x20; <br/>\<br/>
+&#x20; <br/><br/>
 &#x20; <a href="[https://github.com/ClincePaul](https://github.com/ClincePaul)">GitHub</a>
 &#x20; &nbsp; • &nbsp;
-&#x20; <a href="[https://www.linkedin.com/in/clince-paul-724431239/](https://www.linkedin.com/in/clince-paul-724431239/)">LinkedIn\</a>
+&#x20; <a href="[https://www.linkedin.com/in/clince-paul-724431239/](https://www.linkedin.com/in/clince-paul-724431239/)">LinkedIn</a>
 </p>
 
 ---
 
-\<p align="center">
-&#x20; \<strong>FlowChat\</strong>
-&#x20; \<br/>
+<p align="center">
+&#x20; <strong>FlowChat</strong>
+&#x20; <br/>
 &#x20; Bringing communication and productivity together.
-&#x20; \<br/>\<br/>
-&#x20; Made with Flutter ❤️
-\</p>
+&#x20; <br/><br/>
+&#x20; Made with Flutter 
+</p>
