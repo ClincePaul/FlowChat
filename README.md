@@ -15,59 +15,29 @@
 The application brings together real-time messaging, group conversations, audio and video communication, collaborative meetings, file management, and advanced media editing capabilities into a unified mobile experience.
 
 Built with a modular architecture and scalable development practices, FlowChat focuses on delivering a smooth, consistent, and intuitive user experience.
-
 ## Screenshots
 
 #### App Overview
 
-\<table width="100%">
-\<tr>
-\<th width="25%">Login\</th>
-\<th width="25%">Registration\</th>
-\<th width="25%">Email Verification\</th>
-\<th width="25%">Profile Details\</th>
-\</tr>
-\<tr>
-\<td>\<img src="screenshots/app_overview/login.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/registration.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/email_verification.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/profile_details.jpg" width="100%" height="260" />\</td>
-\</tr>
-\<tr>
-\<th>Language Selection\</th>
-\<th>Storage Settings\</th>
-\<th>File Storage\</th>
-\<th>Image Storage\</th>
-\</tr>
-\<tr>
-\<td>\<img src="screenshots/app_overview/language_selection.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/storage_settings.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/file_storage.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/image_storage.jpg" width="100%" height="260" />\</td>
-\</tr>
-\</table>
+| Login | Registration | Email Verification | Profile Details |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/app_overview/login.jpg" width="180"> | <img src="screenshots/app_overview/registration.jpg" width="180"> | <img src="screenshots/app_overview/email_verification.jpg" width="180"> | <img src="screenshots/app_overview/profile_details.jpg" width="180"> |
+
+| Language Selection | Storage Settings | File Storage | Image Storage |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/app_overview/language_selection.jpg" width="180"> | <img src="screenshots/app_overview/storage_settings.jpg" width="180"> | <img src="screenshots/app_overview/file_storage.jpg" width="180"> | <img src="screenshots/app_overview/image_storage.jpg" width="180"> |
 
 #### Image Editing & Conversion
 
-\<table width="100%"> \<tr> \<th width="25%">Image Editing Tools\</th> \<th width="25%">Image Filters\</th> \<th width="25%">Image Converter\</th> \<th width="25%">Image to Text\</th> \</tr> \<tr> \<td>\<img src="screenshots/app_overview/img_editing_tools.jpg" width="100%" height="260" />\</td> \<td>\<img src="screenshots/app_overview/img_52.jpg" width="100%" height="260" />\</td> \<td>\<img src="screenshots/app_overview/img_converter.jpg" width="100%" height="260" />\</td> \<td>\<img src="screenshots/app_overview/img_to_txt_converter.jpg" width="100%" height="260" />\</td> \</tr> \</table>
+| Image Editing Tools | Image Filters | Image Converter | Image to Text |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/app_overview/img_editing_tools.jpg" width="180"> | <img src="screenshots/app_overview/img_52.jpg" width="180"> | <img src="screenshots/app_overview/img_converter.jpg" width="180"> | <img src="screenshots/app_overview/img_to_txt_converter.jpg" width="180"> |
 
 #### Audio Editing & Conversion
 
-\<table width="100%">
-\<tr>
-\<th width="25%">Audio Storage\</th>
-\<th width="25%">Audio Editor\</th>
-\<th width="25%">Audio Converter\</th>
-\<th width="25%">Audio Merging\</th>
-\</tr>
-\<tr>
-\<td>\<img src="screenshots/app_overview/audio_storage.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/audio_editor.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/audio_converter.jpg" width="100%" height="260" />\</td>
-\<td>\<img src="screenshots/app_overview/audio_merging.jpg" width="100%" height="260" />\</td>
-\</tr>
-\</table>
-
+| Audio Storage | Audio Editor | Audio Converter | Audio Merging |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/app_overview/audio_storage.jpg" width="180"> | <img src="screenshots/app_overview/audio_editor.jpg" width="180"> | <img src="screenshots/app_overview/audio_converter.jpg" width="180"> | <img src="screenshots/app_overview/audio_merging.jpg" width="180"> |
 
 ---
 
