@@ -20,11 +20,11 @@ Built with a modular architecture and scalable development practices, FlowChat f
 
 ### Onboarding Experience
 
-| Welcome Screen | Language Selection | Privacy |
+| Welcome Screen | Privacy | Features |
 |:---:|:---:|:---:|
 | ![Welcome](screenshots/onboarding/onboarding_welcome.jpg) | ![Privacy](screenshots/onboarding/onboarding_Privacy.jpg) | ![Features](screenshots/onboarding/onboarding_features.jpg) |
 
-| Features | Onboarding Complete |
+| Onboarding Complete | Language Selection |
 |:---:|:---:|
 | ![Complete](screenshots/onboarding/onboarding_complete.jpg) | ![Language Selection](screenshots/onboarding/language_selection.jpg) |
 
