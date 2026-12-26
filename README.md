@@ -1,8 +1,8 @@
 # FlowChat
 
-\<p align="center">   \<strong>A Modern Communication & Collaboration Experience\</strong> \</p>
+<p align="center">   \<strong>A Modern Communication & Collaboration Experience\</strong> \</p>
 
-\<p align="center">   A feature-rich mobile application built with Flutter, bringing messaging, collaboration, file management, online meetings, and media editing together in one unified experience. \</p>
+<p align="center">   A feature-rich mobile application built with Flutter, bringing messaging, collaboration, file management, online meetings, and media editing together in one unified experience. \</p>
 
 <p align="center">   <img src="https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white" />   <img src="https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white" />   <img src="https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase&logoColor=black" />   <img src="https://img.shields.io/badge/Riverpod-State%20Management-5C6BC0" />   <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-333333" /> </p>
 
@@ -20,31 +20,26 @@ Built with a modular architecture and scalable development practices, FlowChat f
 
 ### App Overview
 
-| Welcome & Authentication | Registration | Email Verification |
-|:---:|:---:|:---:|
-| ![Login](screenshots/app_overview/login.jpg) | ![Registration](screenshots/app_overview/registration.jpg) | ![Email Verification](screenshots/app_overview/email_verification.jpg) |
+| Login | Registration | Email Verification | Profile Details |
+|:---:|:---:|:---:|:---:|
+| ![Login](screenshots/app_overview/login.jpg) | ![Registration](screenshots/app_overview/registration.jpg) | ![Email Verification](screenshots/app_overview/email_verification.jpg) | ![Profile Details](screenshots/app_overview/profile_details.jpg) |
 
-| Profile Details | Language Selection | Storage Settings |
-|:---:|:---:|:---:|
-| ![Profile Details](screenshots/app_overview/profile_details.jpg) | ![Language Selection](screenshots/app_overview/language_selection.jpg) | ![Storage Settings](screenshots/app_overview/storage_settings.jpg) |
-
-### File Management & Storage
-
-| File Storage | Image Storage | Audio Storage |
-|:---:|:---:|:---:|
-| ![File Storage](screenshots/app_overview/file_storage.jpg) | ![Image Storage](screenshots/app_overview/image_storage.jpg) | ![Audio Storage](screenshots/app_overview/audio_storage.jpg) |
+| Language Selection | Storage Settings | File Storage | Image Storage |
+|:---:|:---:|:---:|:---:|
+| ![Language Selection](screenshots/app_overview/language_selection.jpg) | ![Storage Settings](screenshots/app_overview/storage_settings.jpg) | ![File Storage](screenshots/app_overview/file_storage.jpg) | ![Image Storage](screenshots/app_overview/image_storage.jpg) |
 
 ### Image Editing & Conversion
 
-| Image Editing Tools | Image Converter | Image to Text |
-|:---:|:---:|:---:|
-| ![Image Editing](screenshots/app_overview/img_editing_tools.jpg) | ![Image Converter](screenshots/app_overview/img_converter.jpg) | ![Image to Text](screenshots/app_overview/img_to_txt_converter.jpg) |
+| Image Editing Tools | Image Filters | Image Converter | Image to Text |
+|:---:|:---:|:---:|:---:|
+| ![Image Editing](screenshots/app_overview/img_editing_tools.jpg) | ![Image Filters](screenshots/app_overview/img_52.jpg) | ![Image Converter](screenshots/app_overview/img_converter.jpg) | ![Image to Text](screenshots/app_overview/img_to_txt_converter.jpg) |
 
 ### Audio Editing & Conversion
 
-| Audio Editor | Audio Converter | Audio Merging |
-|:---:|:---:|:---:|
-| ![Audio Editor](screenshots/app_overview/audio_editor.jpg) | ![Audio Converter](screenshots/app_overview/audio_converter.jpg) | ![Audio Merging](screenshots/app_overview/audio_merging.jpg) |
+| Audio Storage | Audio Editor | Audio Converter | Audio Merging |
+|:---:|:---:|:---:|:---:|
+| ![Audio Storage](screenshots/app_overview/audio_storage.jpg) | ![Audio Editor](screenshots/app_overview/audio_editor.jpg) | ![Audio Converter](screenshots/app_overview/audio_converter.jpg) | ![Audio Merging](screenshots/app_overview/audio_merging.jpg) |
+
 ---
 
 ## Key Features
