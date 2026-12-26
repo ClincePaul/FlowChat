@@ -111,10 +111,10 @@ The project structure separates application features, business logic, data handl
 
 ## Supported Platforms
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Android-Supported-3DDC84?logo=android&logoColor=white](https://img.shields.io/badge/Android-Supported-3DDC84?logo=android\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/iOS-Supported-000000?logo=apple&logoColor=white](https://img.shields.io/badge/iOS-Supported-000000?logo=apple\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-Supported-3DDC84?logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/iOS-Supported-000000?logo=apple&logoColor=white" />
+</p>
 
 FlowChat is designed specifically for mobile platforms, supporting both Android and iOS.
 
