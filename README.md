@@ -429,7 +429,7 @@ flutter run
 &#x20; <strong>Clince Paul</strong>
 &#x20; <br/>
 &#x20; Flutter Developer | Mobile Application Developer
-&#x20; <br/><br/>
+&#x20; <br/>
 &#x20; <a href="[https://github.com/ClincePaul](https://github.com/ClincePaul)">GitHub</a>
 &#x20; &nbsp; • &nbsp;
 &#x20; <a href="[https://www.linkedin.com/in/clince-paul-724431239/](https://www.linkedin.com/in/clince-paul-724431239/)">LinkedIn</a>
@@ -441,6 +441,6 @@ flutter run
 &#x20; <strong>FlowChat</strong>
 &#x20; <br/>
 &#x20; Bringing communication and productivity together.
-&#x20; <br/><br/>
+&#x20; <br/>
 &#x20; Made with Flutter 
 </p>
