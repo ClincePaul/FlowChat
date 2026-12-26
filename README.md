@@ -4,7 +4,7 @@
 
 \<p align="center">   A feature-rich mobile application built with Flutter, bringing messaging, collaboration, file management, online meetings, and media editing together in one unified experience. \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Riverpod-State%20Management-5C6BC0](https://img.shields.io/badge/Riverpod-State%20Management-5C6BC0)" />   \<img src="[https://img.shields.io/badge/Platform-iOS%20%7C%20Android-333333](https://img.shields.io/badge/Platform-iOS%20%7C%20Android-333333)" /> \</p>
+<p align="center">   <img src="https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white" />   <img src="https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white" />   <img src="https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase&logoColor=black" />   <img src="https://img.shields.io/badge/Riverpod-State%20Management-5C6BC0" />   <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-333333" /> </p>
 
 ---
 
