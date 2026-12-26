@@ -23,19 +23,19 @@ Built with a modular architecture and scalable development practices, FlowChat f
 |:---:|:---:|:---:|:---:|
 | <img src="screenshots/app_overview/login.jpg" width="180"> | <img src="screenshots/app_overview/registration.jpg" width="180"> | <img src="screenshots/app_overview/email_verification.jpg" width="180"> | <img src="screenshots/app_overview/profile_details.jpg" width="180"> |
 
-| Language Selection | Storage Settings | File Storage | Image Storage |
+| <sub>Language Selection</sub> | <sub>Storage Settings</sub> | <sub>File Storage</sub> | <sub>Image Storage</sub> |
 |:---:|:---:|:---:|:---:|
 | <img src="screenshots/app_overview/language_selection.jpg" width="180"> | <img src="screenshots/app_overview/storage_settings.jpg" width="180"> | <img src="screenshots/app_overview/file_storage.jpg" width="180"> | <img src="screenshots/app_overview/image_storage.jpg" width="180"> |
 
 #### Image Editing & Conversion
 
-| Image Editing Tools | Image Filters | Image Converter | Image to Text |
+| <sub>Image Editing Tools</sub> | <sub>Image Filters</sub> | <sub>Image Converter</sub> | <sub>Image to Text</sub> |
 |:---:|:---:|:---:|:---:|
 | <img src="screenshots/app_overview/img_editing_tools.jpg" width="180"> | <img src="screenshots/app_overview/img_52.jpg" width="180"> | <img src="screenshots/app_overview/img_converter.jpg" width="180"> | <img src="screenshots/app_overview/img_to_txt_converter.jpg" width="180"> |
 
 #### Audio Editing & Conversion
 
-| Audio Storage | Audio Editor | Audio Converter | Audio Merging |
+| <sub>Audio Storage</sub> | <sub>Audio Editor</sub> | <sub>Audio Converter</sub> | <sub>Audio Merging</sub> |
 |:---:|:---:|:---:|:---:|
 | <img src="screenshots/app_overview/audio_storage.jpg" width="180"> | <img src="screenshots/app_overview/audio_editor.jpg" width="180"> | <img src="screenshots/app_overview/audio_converter.jpg" width="180"> | <img src="screenshots/app_overview/audio_merging.jpg" width="180"> |
 
