@@ -1,6 +1,6 @@
 # FlowChat
 
-<p align="center">   \<strong>A Modern Communication & Collaboration Experience\</strong> \</p>
+<p align="center">   <strong>A Modern Communication & Collaboration Experience\</strong> </p>
 
 <p align="center">   A feature-rich mobile application built with Flutter, bringing messaging, collaboration, file management, online meetings, and media editing together in one unified experience. \</p>
 
