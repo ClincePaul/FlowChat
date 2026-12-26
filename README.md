@@ -426,13 +426,13 @@ flutter run
 ## Developer
 
 <p align="center">
-&#x20; <strong>Clince Paul</strong>
-&#x20; <br/>
-&#x20; Flutter Developer | Mobile Application Developer
-&#x20; <br/>
-&#x20; <a href="[https://github.com/ClincePaul](https://github.com/ClincePaul)">GitHub</a>
-&#x20; &nbsp; • &nbsp;
-&#x20; <a href="[https://www.linkedin.com/in/clince-paul-724431239/](https://www.linkedin.com/in/clince-paul-724431239/)">LinkedIn</a>
+  <strong>Clince Paul</strong>
+  <br/>
+  Flutter Developer | Mobile Application Developer
+  <br/>
+  <a href="https://github.com/ClincePaul">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/clince-paul-724431239/">LinkedIn</a>
 </p>
 
 ---
