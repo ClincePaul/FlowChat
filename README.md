@@ -120,41 +120,305 @@ FlowChat is designed specifically for mobile platforms, supporting both Android 
 
 ---
 
-## Project Structure
+## Project Structure — Hybrid Architecture (Clean Architecture + MVVM Arch)
 
 ```text
+
 FlowChat/
+│
 ├── lib/
+│   │
 │   ├── core/
+│   │   │
 │   │   ├── constants/
-│   │   ├── theme/
-│   │   ├── router/
+│   │   │   ├── app_strings.dart
+│   │   │   ├── firebase_collections.dart
+│   │   │   ├── api_endpoints.dart
+│   │   │   ├── app_assets.dart
+│   │   │   └── regex_patterns.dart
+│   │   │
+│   │   ├── errors/
+│   │   │   ├── failures.dart
+│   │   │   └── exceptions.dart
+│   │   │
+│   │   ├── utils/
+│   │   │   ├── validators.dart
+│   │   │   ├── date_utils.dart
+│   │   │   ├── number_utils.dart
+│   │   │   ├── string_utils.dart
+│   │   │   ├── file_utils.dart
+│   │   │   ├── media_utils.dart
+│   │   │   └── permission_utils.dart
+│   │   │
 │   │   ├── services/
-│   │   └── utils/
+│   │   │   ├── firebase_service.dart
+│   │   │   ├── firestore_service.dart
+│   │   │   ├── network_info.dart
+│   │   │   ├── secure_storage_service.dart
+│   │   │   ├── hive_service.dart
+│   │   │   ├── sqlite_service.dart
+│   │   │   ├── shared_preferences_service.dart
+│   │   │   ├── device_info_service.dart
+│   │   │   ├── permission_service.dart
+│   │   │   ├── notification_service.dart
+│   │   │   ├── logger_service.dart
+│   │   │   └── file_service.dart
+│   │   │
+│   │   ├── state/                     // GLOBAL RIVERPOD PROVIDERS
+│   │   │   ├── auth/
+│   │   │   │   ├── auth_state.dart
+│   │   │   │   └── auth_notifier.dart
+│   │   │   │
+│   │   │   ├── chat/
+│   │   │   │   ├── chat_overview_state.dart
+│   │   │   │   └── chat_overview_notifier.dart
+│   │   │   │
+│   │   │   ├── theme/
+│   │   │   │   └── theme_provider.dart
+│   │   │   │
+│   │   │   ├── locale/
+│   │   │   │   ├── locale_state.dart
+│   │   │   │   └── locale_notifier.dart
+│   │   │   │
+│   │   │   └── connectivity/
+│   │   │       ├── connectivity_state.dart
+│   │   │       └── connectivity_notifier.dart
+│   │   │
+│   │   ├── widgets/                   // GLOBAL REUSABLE WIDGETS
+│   │   │   ├── loading_widget.dart
+│   │   │   ├── error_widget.dart
+│   │   │   ├── empty_state_widget.dart
+│   │   │   ├── app_dialog.dart
+│   │   │   └── common_app_bar.dart
+│   │   │
+│   │   └── shared_domain/             // ONLY WHEN MULTIPLE FEATURES
+│   │       ├── entities/
+│   │       ├── repositories/
+│   │       └── usecases/
+│   │
 │   │
 │   ├── features/
+│   │   │
 │   │   ├── authentication/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   │
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── params/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   │
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   ├── onboarding/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   ├── messaging/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── params/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   ├── groups/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── params/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   ├── calls/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── params/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   ├── meetings/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── params/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   ├── storage/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── params/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   ├── media_viewers_and_editor/
+│   │   │   ├── data/
+│   │   │   │   ├── models/
+│   │   │   │   ├── datasources/
+│   │   │   │   └── repositories/
+│   │   │   ├── domain/
+│   │   │   │   ├── entities/
+│   │   │   │   ├── params/
+│   │   │   │   ├── repositories/
+│   │   │   │   └── usecases/
+│   │   │   └── presentation/
+│   │   │       ├── view/
+│   │   │       ├── viewmodel/
+│   │   │       └── local_widgets/
+│   │   │
 │   │   └── settings/
+│   │       ├── data/
+│   │       │   ├── models/
+│   │       │   ├── datasources/
+│   │       │   └── repositories/
+│   │       ├── domain/
+│   │       │   ├── entities/
+│   │       │   ├── params/
+│   │       │   ├── repositories/
+│   │       │   └── usecases/
+│   │       └── presentation/
+│   │           ├── view/
+│   │           ├── viewmodel/
+│   │           └── local_widgets/
+│   │
+│   │
+│   ├── di/                            // DEPENDENCY INJECTION
+│   │   ├── injection_container.dart
+│   │   ├── core_di.dart
+│   │   ├── auth_di.dart
+│   │   ├── onboarding_di.dart
+│   │   ├── messaging_di.dart
+│   │   ├── groups_di.dart
+│   │   ├── calls_di.dart
+│   │   ├── meetings_di.dart
+│   │   ├── storage_di.dart
+│   │   ├── media_di.dart
+│   │   └── settings_di.dart
+│   │
+│   │
+│   ├── routes/
+│   │   ├── app_routes.dart
+│   │   ├── app_router.dart
+│   │   ├── route_names.dart
+│   │   └── route_guards.dart
+│   │
+│   │
+│   ├── theme/
+│   │   ├── base/
+│   │   │   ├── app_colors.dart
+│   │   │   ├── app_textstyles.dart
+│   │   │   ├── app_spacing.dart
+│   │   │   ├── app_radius.dart
+│   │   │   ├── app_shadows.dart
+│   │   │   └── app_elevations.dart
+│   │   │
+│   │   ├── components/
+│   │   │   ├── button_theme.dart
+│   │   │   ├── input_theme.dart
+│   │   │   ├── card_theme.dart
+│   │   │   ├── appbar_theme.dart
+│   │   │   └── bottomnav_theme.dart
+│   │   │
+│   │   ├── animations/
+│   │   │   └── app_animations.dart
+│   │   │
+│   │   └── app_theme.dart
+│   │
 │   │
 │   └── main.dart
 │
-├── screenshots/
-│   └── onboarding/
-│       ├── language_selection.jpg
-│       ├── onboarding_Privacy.jpg
-│       ├── onboarding_complete.jpg
-│       ├── onboarding_features.jpg
-│       └── onboarding_welcome.jpg
 │
+├── assets/
+│   ├── animations/
+│   ├── fonts/
+│   ├── icons/
+│   ├── images/
+│   ├── sounds/
+│   └── lottie/
+│
+│
+├── screenshots/
+│   └── app_overview/
+│       ├── audio_converter.jpg
+│       ├── audio_editor.jpg
+│       ├── audio_merging.jpg
+│       ├── audio_storage.jpg
+│       ├── email_verification.jpg
+│       ├── file_storage.jpg
+│       ├── image_storage.jpg
+│       ├── img_52.jpg
+│       ├── img_converter.jpg
+│       ├── img_editing_tools.jpg
+│       ├── img_to_txt_converter.jpg
+│       ├── language_selection.jpg
+│       ├── login.jpg
+│       ├── profile_details.jpg
+│       ├── registration.jpg
+│       └── storage_settings.jpg
+│
+│
+├── android/
+├── ios/
+├── test/
 ├── pubspec.yaml
-└── README.md
+├── analysis_options.yaml
+├── README.md
+└── .gitignore
+
 ```
 
 
