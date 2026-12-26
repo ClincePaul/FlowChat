@@ -1,4 +1,7 @@
-# FlowChat
+<h1>
+  FlowChat
+  <img src="https://img.shields.io/badge/Active%20Development-FF9800?style=flat" />
+</h1>
 
 <p align="center">   <strong>A Modern Communication & Collaboration Experience</strong> </p>
 
