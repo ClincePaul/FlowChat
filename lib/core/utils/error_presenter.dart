@@ -1,7 +1,8 @@
 import 'package:flowchat/core/errors/app_error_types.dart';
+import 'package:flowchat/core/services/sound/app_sound_service.dart';
+import 'package:flowchat/core/utils/tr.dart';
 import 'package:flowchat/core/widgets/app_status_banner/app_status_banner.dart';
 import 'package:flutter/material.dart';
-import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import '../errors/app_error.dart';
 
 class ErrorPresenter {
@@ -18,25 +19,25 @@ class ErrorPresenter {
         break;
 
       case AppErrorType.invalidUrl:
-        icon = MdiIcons.linkVariantOff;
+        icon = icon = Icons.link_off;
         break;
 
       case AppErrorType.invalidArgument:
-        icon = MdiIcons.databaseOff;
+        icon = Icons.storage_outlined;
         break;
 
       case AppErrorType.platformException:
-        icon = MdiIcons.cellphoneLinkOff;
+        icon = Icons.phone_android_outlined;
         break;
 
       case AppErrorType.unknown:
-        icon = MdiIcons.cloudQuestion;
+        icon = Icons.help_outline;
         break;
     }
-
+    AppSoundService.play(AppSound.notification);
     AppStatusBanner.show(
       context: context,
-      message: message,
+      message: tr(context,message),
       icon: icon,
     );
   }

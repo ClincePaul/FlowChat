@@ -11,10 +11,7 @@ class MediaCompressionService {
   Future<File> compress(File file) async {
     final dir = await getTemporaryDirectory();
 
-    final targetPath = p.join(
-      dir.path,
-      "${DateTime.now().millisecondsSinceEpoch}.jpg",
-    );
+    final targetPath = p.join(dir.path, 'edited_current.jpg'); //thsi is for instead of creating edited image every time overwrite the same one 
 
     int quality = 90;
     File? compressedFile;

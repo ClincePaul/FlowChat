@@ -15,16 +15,34 @@ class Validators {
     return null; // valid
   }
 
-  static String? validateUsername(String? value) {
+  static String? validatepassword(String? value) {
     if (value == null || value.trim().isEmpty) {
-      return "error_username_empty";
+      return "error_password_empty";
     }
 
-    if (value.length < 2) {
-      return "error_username_short";
+    if (value.length < 5) {
+      return "error_password_short";
     }
     if (value.length > 30) {
-      return "error_username_long";
+      return "error_password_long";
+    }
+    if (!RegexPatterns.uppercaseLetter.hasMatch(value)) {
+      return "error_password_uppercase";
+    }
+    if (!RegexPatterns.specialCharacter.hasMatch(value)) {
+      return "error_password_special";
+    }
+
+    return null;
+  }
+
+  static String? validateName(String? value) {
+    if (value == null || value.trim().isEmpty) {
+      return "error_name_empty";
+    }
+
+    if (value.trim().length < 3) {
+      return "error_name_short";
     }
 
     return null;

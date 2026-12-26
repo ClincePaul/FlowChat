@@ -87,7 +87,7 @@ class _BrandedHeaderState extends State<BrandedHeader>
         FadeTransition(
           opacity: _iconFade,
           child: Image.asset(
-            AppAssets.appIconTransparent,
+            AppAssets.appIcon,
             height: 40,
           ),
         ),

@@ -1,22 +1,29 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flowchat/core/utils/tr.dart';
 
-class WaveTextAnimation extends ConsumerStatefulWidget {
-  const WaveTextAnimation({super.key});
+class WaveTextAnimation extends StatefulWidget {
+  final Color? color;
+  final double? fontSize;
+  const WaveTextAnimation({
+    super.key,
+     this.color,
+     this.fontSize,
+    });
 
   @override
-  ConsumerState<WaveTextAnimation> createState() => _WaveTextAnimationState();
+  State<WaveTextAnimation> createState() => _WaveTextAnimationState();
 }
 
-class _WaveTextAnimationState extends ConsumerState<WaveTextAnimation>
+class _WaveTextAnimationState extends State<WaveTextAnimation>
     with SingleTickerProviderStateMixin {
-  late AnimationController _controller;
+  late final AnimationController _controller;
 
-  /// 🔧 Tunable values
+  /// 🔧 Tunable values (UNCHANGED)
   final double amplitude = 6;
   final double frequency = 2;
+
+  late List<String> _characters;
 
   @override
   void initState() {
@@ -29,6 +36,13 @@ class _WaveTextAnimationState extends ConsumerState<WaveTextAnimation>
   }
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+
+    _characters = tr(context, 'app_name').split('');
+  }
+
+  @override
   void dispose() {
     _controller.dispose();
     super.dispose();
@@ -36,29 +50,35 @@ class _WaveTextAnimationState extends ConsumerState<WaveTextAnimation>
 
   @override
   Widget build(BuildContext context) {
-    final characters = tr(context, 'app_name').split('');
+    final style = Theme.of(context).textTheme.headlineMedium!.copyWith(color: widget.color ?? Colors.grey.shade600 , fontSize: widget.fontSize);
 
-    return AnimatedBuilder(
-      animation: _controller,
-      builder: (context, child) {
-        final t = _controller.value;
+    return RepaintBoundary(
+      child: AnimatedBuilder(
+        animation: _controller,
+        builder: (context, child) {
+          final t = _controller.value;
 
-        return Row(
-          mainAxisSize: MainAxisSize.min,
-          children: List.generate(characters.length, (index) {
-            final phaseShift = index * 0.5;
-            final y = sin((t * 2 * pi * frequency) + phaseShift) * amplitude;
+          return Row(
+            mainAxisSize: MainAxisSize.min,
+            children: List.generate(_characters.length, (index) {
+              final phaseShift = index * 0.5;
 
-            return Transform.translate(
-              offset: Offset(0, y),
-              child: Text(
-                characters[index],
-                style: Theme.of(context).textTheme.headlineLarge,
-              ),
-            );
-          }),
-        );
-      },
+              final y = sin(
+                    (t * 2 * pi * frequency) + phaseShift,
+                  ) *
+                  amplitude;
+
+              return Transform.translate(
+                offset: Offset(0, y),
+                child: Text(
+                  _characters[index],
+                  style: style,
+                ),
+              );
+            }),
+          );
+        },
+      ),
     );
   }
 }

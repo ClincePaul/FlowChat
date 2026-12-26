@@ -1,6 +1,6 @@
 import 'dart:io';
 import 'package:file_picker/file_picker.dart';
-import 'package:flowchat/core/models/media_pick_option.dart';
+import 'package:flowchat/core/models/media/media_pick_option.dart';
 import 'package:flutter/foundation.dart';
 import 'package:image_picker/image_picker.dart';
 
@@ -35,22 +35,26 @@ class MediaService {
     return file != null ? File(file.path) : null;
   }
 
-  Future<File?> pickFromFileSystem({required MediaPickType type}) async {
-    final config = mediaPickOptions[type];
+Future<File?> pickFromFileSystem({
+  required MediaPickType type,
+}) async {
+  final config = mediaPickOptions[type];
 
-    if (config == null) return null;
+  if (config == null) return null;
 
-    final result = await FilePicker.pickFiles(
-      allowMultiple: false,
-      type: config.type,
-      allowedExtensions: config.allowedExtensions,
-    );
+  final result = await FilePicker.pickFiles(
+    allowMultiple: false,
+    type: config.type,
+    allowedExtensions: config.allowedExtensions,
+  );
 
-    if (result == null || result.files.isEmpty) return null;
+  if (result == null || result.files.isEmpty) return null;
 
-    final path = result.files.single.path;
-    if (path == null) return null;
+  final path = result.files.single.path;
 
-    return File(path);
-  }
+  if (path == null) return null;
+
+  return File(path);
+}
+
 }

@@ -1,10 +1,11 @@
+import 'package:flowchat/theme/base/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class UiThemeNotifier extends Notifier<Color> {
   @override
   Color build() {
-    return const Color.fromARGB(255, 48, 73, 181);
+   return AppColors.buttonColor;
   }
 
   void changeColor(Color newColor) {

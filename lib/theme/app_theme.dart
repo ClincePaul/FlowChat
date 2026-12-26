@@ -8,7 +8,9 @@ class AppTheme {
 
     return ThemeData(
       brightness: Brightness.light,
-      scaffoldBackgroundColor: const Color(0xFFF8FBFF),
+     //scaffoldBackgroundColor: const Color.fromARGB(255, 252, 254, 255),
+   scaffoldBackgroundColor: const Color(0xFFF2F4F5),
+   // scaffoldBackgroundColor: const Color.fromARGB(255, 244, 246, 248),
 
       textTheme: TextTheme(
         displayLarge: styles.displayLarge.copyWith(color: Colors.black),

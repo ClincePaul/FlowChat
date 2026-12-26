@@ -1,19 +1,30 @@
 import 'dart:ui';
 import 'package:flowchat/theme/animations/app_motion.dart';
+import 'package:flowchat/theme/app_widgets_theme.dart';
+import 'package:flowchat/theme/base/app_icon_sizes.dart';
 import 'package:flowchat/theme/base/app_padding.dart';
 import 'package:flowchat/theme/base/app_radius.dart';
+import 'package:flowchat/theme/base/app_spacing.dart';
 import 'package:flutter/material.dart';
+
+import 'app_status_banner.dart';
 
 class AppStatusBannerWidget extends StatefulWidget {
   final double screenHeight;
   final String message;
   final IconData icon;
+  final AppStatusBannerPosition position;
+  final String? actionButtonNmae;
+  final VoidCallback? onActionButtonClicked;
 
   const AppStatusBannerWidget({
     super.key,
     required this.screenHeight,
     required this.message,
     required this.icon,
+    required this.position,
+    this.actionButtonNmae,
+    this.onActionButtonClicked,
   });
 
   @override
@@ -40,17 +51,34 @@ class _AppStatusBannerWidgetState extends State<AppStatusBannerWidget>
     fadeAnimation = Tween<double>(
       begin: 0,
       end: 1,
-    ).animate(CurvedAnimation(parent: controller, curve: AppMotion.enter));
+    ).animate(
+      CurvedAnimation(
+        parent: controller,
+        curve: AppMotion.enter,
+      ),
+    );
 
     slideAnimation = Tween<Offset>(
-      begin: const Offset(0, -0.4),
+      begin: widget.position == AppStatusBannerPosition.top
+          ? const Offset(0, -0.4)
+          : const Offset(0, 0.4),
       end: Offset.zero,
-    ).animate(CurvedAnimation(parent: controller, curve: AppMotion.decelerate));
+    ).animate(
+      CurvedAnimation(
+        parent: controller,
+        curve: AppMotion.decelerate,
+      ),
+    );
 
     scaleAnimation = Tween<double>(
       begin: 0.95,
       end: 1,
-    ).animate(CurvedAnimation(parent: controller, curve: AppMotion.enter));
+    ).animate(
+      CurvedAnimation(
+        parent: controller,
+        curve: AppMotion.enter,
+      ),
+    );
 
     controller.forward();
   }
@@ -63,9 +91,13 @@ class _AppStatusBannerWidgetState extends State<AppStatusBannerWidget>
 
   @override
   Widget build(BuildContext context) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
     return Positioned(
-      top: widget.screenHeight * 0.05,
+      top: widget.position == AppStatusBannerPosition.top
+          ? widget.screenHeight * 0.05
+          : null,
+      bottom: widget.position == AppStatusBannerPosition.down
+          ? widget.screenHeight * 0.05
+          : null,
       left: 20,
       right: 20,
       child: Material(
@@ -79,42 +111,40 @@ class _AppStatusBannerWidgetState extends State<AppStatusBannerWidget>
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(AppRadius.xs),
                 child: BackdropFilter(
-                  filter: ImageFilter.blur(sigmaX: 8, sigmaY: 8),
+                  filter: ImageFilter.blur(
+                    sigmaX: 8,
+                    sigmaY: 8,
+                  ),
                   child: Container(
                     padding: AppPadding.statusBannerPadding,
                     decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(AppRadius.sm),
-
-                      color: isDark
-                          ? const Color(0xFF1F2937).withValues(
-                              alpha: 0.85,
-                            ) // bluish dark
-                          : const Color(0xFFF3F4F6).withValues(alpha: 0.9),
+                      borderRadius: BorderRadius.circular(AppRadius.xs),
+                      color: AppThemeColors.appStatusBannerBgColor(context),
                       border: Border.all(
-                        color: isDark
-                            ? Colors.white.withValues(alpha: 0.08)
-                            : Colors.black.withValues(alpha: 0.05),
+                        color: AppThemeColors
+                            .appStatusBannerBorderColor(context),
                       ),
                     ),
                     child: Row(
                       children: [
                         Icon(
                           widget.icon,
-                          color: isDark ? Colors.white : Colors.black87,
-                          size: 20,
+                          size: AppIconSize.iconMd,
                         ),
-
-                        const SizedBox(width: 8),
-
+                        const SizedBox(width: AppSpacing.sm),
                         Expanded(
                           child: Text(
-                            widget.message,
-                            style: TextStyle(
-                              color: isDark ? Colors.white : Colors.black87,
-                              fontSize: 13,
-                              fontWeight: FontWeight.w500,
-                            ),
+                           widget.message,
+                            style: Theme.of(context).textTheme.bodyMedium!.copyWith(fontWeight: FontWeight.normal),
                           ),
+                        ),
+                     if(widget.actionButtonNmae?.isNotEmpty == true)
+                        GestureDetector(
+                          onTap: widget.onActionButtonClicked,
+                          child: Text(
+                              widget.actionButtonNmae!,
+                              style: Theme.of(context).textTheme.bodyMedium!.copyWith(fontWeight: FontWeight.normal,color: Colors.blue),
+                            ),
                         ),
                       ],
                     ),
@@ -128,3 +158,4 @@ class _AppStatusBannerWidgetState extends State<AppStatusBannerWidget>
     );
   }
 }
+

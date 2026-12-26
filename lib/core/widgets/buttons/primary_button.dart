@@ -14,7 +14,13 @@ class PrimaryButton extends ConsumerWidget {
   final bool isLoading;
   final double height;
   final IconData? icon;
+  final double? iconSize;
   final TextStyle? textStyle;
+  final double? borderRadius;
+  final Color? backgroundColor;
+  final Color? borderColor;
+  final Color? iconColor;
+  final double? iconTextGap;
 
   const PrimaryButton({
     super.key,
@@ -23,12 +29,18 @@ class PrimaryButton extends ConsumerWidget {
     this.isLoading = false,
     this.height = AppButtonSize.buttonHeight,
     this.icon,
+    this.iconSize,
     this.textStyle,
+    this.borderRadius,
+    this.backgroundColor,
+    this.iconColor,
+    this.iconTextGap,
+    this.borderColor,
   });
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final btnColor = ref.watch(uiThemeProvider);
+    final btnColor = backgroundColor ?? ref.watch(uiThemeProvider);
     final isDisabled = onPressed == null || isLoading;
     return SizedBox(
       width: double.infinity,
@@ -38,16 +50,28 @@ class PrimaryButton extends ConsumerWidget {
         style:
             ElevatedButton.styleFrom(
               backgroundColor: btnColor,
-              disabledBackgroundColor: btnColor.withValues(alpha: 0.5),
+              disabledBackgroundColor: isLoading
+                  ? btnColor
+                  : btnColor?.withValues(alpha: 0.5),
               foregroundColor: Colors.white,
               disabledForegroundColor: Colors.white.withValues(alpha: 0.4),
               elevation: 0,
+              shadowColor: Colors.transparent,
+              surfaceTintColor: Colors.transparent,
+              padding: EdgeInsets.zero,
+              splashFactory: NoSplash.splashFactory,
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(AppRadius.xl),
+                borderRadius: BorderRadius.circular(
+                  borderRadius ?? AppRadius.xl,
+                ),
+                side: borderColor != null
+                    ? BorderSide(color: borderColor!, width: 1)
+                    : BorderSide.none,
               ),
             ).copyWith(
               mouseCursor: WidgetStateProperty.all(SystemMouseCursors.click),
             ),
+
         child: isLoading
             ? SizedBox(
                 height: AppSpacing.lg,
@@ -56,21 +80,34 @@ class PrimaryButton extends ConsumerWidget {
               )
             : Row(
                 mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   if (icon != null) ...[
-                    Icon(icon, size: AppIconSize.iconLg),
-                    const SizedBox(width: AppSpacing.sm),
+                    Icon(
+                      icon,
+                      size: iconSize ?? AppIconSize.iconLg,
+                      color: iconColor,
+                    ),
+                    SizedBox(width: iconTextGap ?? AppSpacing.xxs),
                   ],
-                  Text(
-                    text,
-                    style:
-                        textStyle ??
-                        Theme.of(context).textTheme.headlineSmall!.copyWith(
-                          color: isDisabled
-                              ? Colors.white.withValues(alpha: 0.6)
-                              : Colors.white,
-                          fontWeight: FontWeight.w600,
-                        ),
+
+                  Align(
+                    alignment: Alignment.center,
+                    child: Text(
+                      text,
+                      maxLines: 1,
+                      overflow: TextOverflow.fade,
+                      softWrap: false,
+                      style:
+                          textStyle ??
+                          Theme.of(context).textTheme.headlineSmall!.copyWith(
+                            color: isDisabled
+                                ? Colors.white.withValues(alpha: 0.6)
+                                : Colors.white,
+                            fontWeight: FontWeight.w500,
+                            fontSize: 14.5
+                          ),
+                    ),
                   ),
                 ],
               ),

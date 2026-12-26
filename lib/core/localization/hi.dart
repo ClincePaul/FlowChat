@@ -3,8 +3,11 @@
 const Map<String, String> hi = {
 //Common Names      -------------------------------------------------------- 
 
- "app_name"            : "Flow Chat",
+ "app_name"             : "Flow Chat",
 
+"image_pick_failed"     : "छवि चुनने में विफल",
+"image_not_selected"    : "कोई छवि चयनित नहीं",
+"image_too_large"       : "2 MB से कम आकार की छवि चुनें",
 
 //Url Exceptions     -------------------------------------------------------- 
   "url_launch_failed"  : "लिंक खोलने में असमर्थ",
@@ -13,12 +16,6 @@ const Map<String, String> hi = {
   "invalid_argument"   : "अनुरोध अमान्य है",
   "unknown_error"      : "अप्रत्याशित त्रुटि। पुनः प्रयास करें",
   "platform_error"     : "यह क्रिया यहाँ समर्थित नहीं है",
-
-
-// Splash Screen Texts    ---------------------------------------------------  
- "spl_txt1"            : "अगली पीढ़ी का कॉलिंग अनुभव",
- "spl_txt2"            : "सुरक्षित | तेज़ | भरोसेमंद",
-
 
 //OnBoarding Screen Texts   ---------------------------------------------------
   "onb_title_1"        : "FlowChat में आपका स्वागत है",
@@ -30,40 +27,55 @@ const Map<String, String> hi = {
   "onb_title_4"        : "जुड़े रहें",
   "onb_desc_4"         : "उन लोगों के करीब रहें जो आपके लिए सबसे महत्वपूर्ण हैं। तुरंत संदेश भेजें और पल साझा करें। FlowChat आपकी बातचीत को हर जगह जारी रखता है।",
   "onb_privacy_txt_1"  : "हमारी ",
-  "onb_privacy_policy" : "गोपनीयता नीति",
-  "onb_privacy_txt_2"  : " पढ़ें और स्वीकार करने के लिए Agree and Continue पर टैप करें ",
-  "onb_terms"          : "सेवा की शर्तें",
+  "onb_privacy_txt_2"  : " और ",
+  "onb_privacy_txt_3"  : " पढ़ें। 'सहमत हों और जारी रखें' पर टैप करके, आप इन्हें स्वीकार करते हैं।",
   "onb_agreeBtn"       : "सहमत हों और जारी रखें",
+
+
+
+//Language Selection Screen Texts ---------------------------------------------------
+"lang_title_small" : "हमें अपने बारे में बताएं",
+"lang_title_1"     : "आपकी पसंदीदा",
+"lang_title_2"     : "भाषा कौन सी है?",
+"lang_continueBtn" : "जारी रखें",
+
+
 
 
 //Auth_Sign Up Screen Texts ---------------------------------------------------
  "auth_signup_title"        : "खाता बनाएं",
- "auth_signup_subtitle"     : "नीचे अपनी जानकारी भरें या सोशल अकाउंट से रजिस्टर करें",
+ "auth_signup_subtitle"     : "अपनी जानकारी दर्ज करें या सोशल मीडिया से साइन अप करें",
 
 //Auth_SIGN UP FIELDS-------------------------------------------------------------
-"auth_signup_username_label" : "उपयोगकर्ता नाम",
-"auth_signup_username_hint"  : "अपना उपयोगकर्ता नाम दर्ज करें",
-"auth_signup_email_label"    : "ईमेल",
-"auth_signup_email_hint"     : "अपना ईमेल दर्ज करें",
+"auth_signup_password_label" : "पासवर्ड",
+"auth_signup_confirm_password_label": "पासवर्ड की पुष्टि करें",
+"auth_signup_email_label"    : "ईमेल आईडी",
+"auth_signup_email_hint"     : "अपनी ईमेल आईडी दर्ज करें",
 
-//Auth_INFO TEXT-------------------------------------------------------------------
-"auth_signup_email_info"     : "हम इस ईमेल पर सत्यापन कोड भेजेंगे",
 
-//Auth_Valiodation BUTTON  ---------------------------------------------------------------------
+//Auth_Validation BUTTON  ---------------------------------------------------------------------
 "auth_signup_verify_button"  : "ईमेल सत्यापित करें",
-"auth_signup_divider_text"   : "_____या इसके साथ साइन अप करें_____",
+"auth_signup_divider_text"   : "या",
+"sign_up_with_google"         : "Google से जुड़ें",
+"sign_up_with_facebook"      : "Facebook से जुड़ें",
 "auth_signup_language_text"  : "भाषा बदलें?",
+"auth_signup_already_have_account": "क्या आपके पास पहले से खाता है?",
+
 
 //Auth_Change Language Sheet
 "auth_signup_lang_title"     : "भाषा चुनें",
 
 //Auth_VALIDATION ---------------------------------------------------------------------
-"error_email_empty"     : "ईमेल खाली नहीं हो सकता",
-"error_invalid_email"   : "अमान्य ईमेल प्रारूप",
-"error_username_empty"  : "उपयोगकर्ता नाम खाली नहीं हो सकता",
-"error_username_short"  : "उपयोगकर्ता नाम बहुत छोटा है",
-"error_username_long"   : "उपयोगकर्ता नाम बहुत लंबा है",
-
+"error_email_empty"        : "ईमेल खाली नहीं हो सकता",
+"error_invalid_email"      : "अमान्य ईमेल प्रारूप",
+"error_password_empty"     : "पासवर्ड खाली नहीं हो सकता",
+"error_password_short"     : "पासवर्ड बहुत छोटा है",
+"error_password_uppercase" : "पासवर्ड में कम से कम एक बड़ा अक्षर होना चाहिए",
+"error_password_special"   : "पासवर्ड में कम से कम एक विशेष वर्ण होना चाहिए",
+"error_password_long"      : "पासवर्ड बहुत लंबा है",
+"auth_signup_password_mismatch": "पासवर्ड मेल नहीं खाते हैं",
+"error_name_empty"         : "नाम खाली नहीं हो सकता",
+"error_name_short"         : "नाम में कम से कम 3 अक्षर होने चाहिए",
 
 //Auth_OTP EMAIL VERIFICATION ---------------------------------------------------
 "auth_otp_title"         : "अपना ईमेल सत्यापित करें",
@@ -71,17 +83,25 @@ const Map<String, String> hi = {
 "auth_otp_resend_prefix" : "कोड नहीं मिला? ",
 "auth_otp_resend_timer"  : "पुनः भेजें ",
 "auth_otp_resend_button" : "कोड पुनः भेजें",
+'auth_otp_invalid'       : 'अमान्य OTP। कृपया पुनः प्रयास करें',
+'auth_otp_expired'       : 'OTP की समय सीमा समाप्त हो गई है। कृपया नया OTP अनुरोध करें',
 
 
 //Auth_profile details ---------------------------------------------------
-"profile_tagline"       : "बस फ्लो और चैट करें",
 "profile_title"         : "प्रोफ़ाइल विवरण",
-"profile_name_hint"     : "नाम",
-"profile_country_code"  : "+91",
-"profile_phone_hint"    : "फ़ोन नंबर",
+"profile_subtitle"      : "अपने बारे में बताएं",
+"add_photo_title"       : "प्रोफ़ाइल फोटो जोड़ें",
+"profile_name_label"    : "नाम",
+"profile_name_hint"     : "अपना नाम दर्ज करें",
+"profile_last_name_label": "अंतिम नाम",
+"profile_last_name_hint": "अपना अंतिम नाम दर्ज करें",
+"profile_country_code"  : "देश",
+"profile_phone_label"   : "फ़ोन नंबर",
+"profile_phone_hint"    : "अपना फोन नंबर दर्ज करें",
 "profile_about_label"   : "परिचय",
 "profile_about_hint"    : "नमस्ते! मैं FlowChat का उपयोग कर रहा हूँ।",
-"profile_info_text"     : "अपनी जानकारी दें ताकि अन्य लोग आपको आसानी से खोज और जुड़ सकें।",
+"profile_secure_title"  : "आपकी जानकारी सुरक्षित है",
+"profile_secure_message": "हम आपकी गोपनीयता का सम्मान करते हैं और आपकी जानकारी कभी भी किसी के साथ साझा नहीं करेंगे।",
 "profile_back_btn"      : "वापस",
 "profile_continue_btn"  : "जारी रखें",
 "profile_skip_btn"      : "छोड़ें",
@@ -90,9 +110,6 @@ const Map<String, String> hi = {
 "empty_no_data_title"   : "कोई परिणाम नहीं मिला",
 "empty_no_data_sub"     : "देश या कोड खोजने का प्रयास करें",
 "media_choose_photo"    : "फोटो चुनें",
-"media_camera"          : "कैमरा",
-"media_gallery"         : "गैलरी",
-"image_pick_failed"     : "छवि चुनने में विफल",
-"image_not_selected"    : "कोई छवि चयनित नहीं",
-"image_too_large"       : "2 MB से कम आकार की छवि चुनें"
+
+
 };

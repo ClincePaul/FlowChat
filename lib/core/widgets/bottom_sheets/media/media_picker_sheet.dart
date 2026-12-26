@@ -1,10 +1,8 @@
-import 'package:flowchat/core/models/media_option.dart';
+import 'package:flowchat/core/models/media/media_option.dart';
 import 'package:flowchat/core/utils/tr.dart';
-import 'package:flowchat/core/widgets/animations/staggered_slide_left.dart';
 import 'package:flowchat/core/widgets/bottom_sheets/base/app_bottom_sheet.dart';
 import 'package:flowchat/core/widgets/bottom_sheets/base/bottom_sheet_drag_handle.dart';
 import 'package:flowchat/core/widgets/bottom_sheets/media/media_option.dart';
-import 'package:flowchat/theme/animations/app_motion.dart';
 import 'package:flowchat/theme/base/app_colors.dart';
 import 'package:flowchat/theme/base/app_icon_sizes.dart';
 import 'package:flowchat/theme/base/app_padding.dart';
@@ -40,15 +38,12 @@ class MediaPickerSheet extends StatelessWidget {
                 ),
                 const SizedBox(width: AppSpacing.xs),
                 RepaintBoundary(
-                  child: StaggeredSlideLeft(
-                    delay: 1 * AppMotion.staggerUnit,
-                    child: Text(
-                      tr(context, "media_choose_photo"),
-                      style: Theme.of(context)
-                          .textTheme
-                          .bodyLarge!
-                          .copyWith(fontWeight: FontWeight.w500),
-                    ),
+                  child: Text(
+                    tr(context, "media_choose_photo"),
+                    style: Theme.of(context)
+                        .textTheme
+                        .bodyMedium!
+                        .copyWith(fontWeight: FontWeight.w500),
                   ),
                 ),
               ],

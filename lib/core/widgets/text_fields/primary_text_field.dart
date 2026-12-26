@@ -1,8 +1,8 @@
-import 'package:flowchat/core/widgets/animations/staggered_slide_up.dart';
-import 'package:flowchat/theme/animations/app_motion.dart';
+import 'package:flowchat/theme/App_widgets_theme.dart';
 import 'package:flowchat/theme/base/app_colors.dart';
 import 'package:flowchat/theme/base/app_icon_sizes.dart';
 import 'package:flowchat/theme/base/app_padding.dart';
+import 'package:flowchat/theme/base/app_radius.dart';
 import 'package:flowchat/theme/base/app_spacing.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -10,7 +10,7 @@ import 'package:flutter/services.dart';
 class PrimaryTextField extends StatelessWidget {
   final TextEditingController? controller;
   final String hintText;
-  final String? topLabel; // 👈 new label above field
+  final String? topLabel;
   final String? errorText;
   final bool obscureText;
   final bool readOnly;
@@ -21,11 +21,14 @@ class PrimaryTextField extends StatelessWidget {
   final FocusNode? focusNode;
   final TextInputType keyboardType;
   final TextInputAction? textInputAction;
-  final Function(String)? onSubmitted;
-  final Function(String)? onChanged;
+  final ValueChanged<String>? onSubmitted;
+  final ValueChanged<String>? onChanged;
   final VoidCallback? onTap;
+  final VoidCallback? onSuffixIconTap;
   final List<TextInputFormatter>? inputFormatters;
   final double? borderRadius;
+  final Color? bgColor;
+  final bool showBorder;
 
   const PrimaryTextField({
     super.key,
@@ -44,108 +47,157 @@ class PrimaryTextField extends StatelessWidget {
     this.textInputAction,
     this.onSubmitted,
     this.inputFormatters,
-    this.onTap, // ✅ added
+    this.onTap,
+    this.onSuffixIconTap,
     this.readOnly = false,
     this.borderRadius,
+    this.bgColor,
+    this.showBorder = false,
   });
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    // final fillColor = bgColor ?? AppThemeColors.textFieldBgColor(context);
 
-    final fillColor = theme.brightness == Brightness.dark
-        ? Colors.grey.shade900
-        : Colors.grey.shade200;
+    final fillColor = showBorder
+        ? Colors.transparent
+        : (bgColor ?? AppThemeColors.cardColor(context));
+    final txtFieldHintTxtColor = AppThemeColors.lightColorTxt(context);
+    final suffixIconColor = AppThemeColors.textFieldSuffixIconColor(context);
+    final prefixIconColor = AppThemeColors.textFieldPrefixIconColor(context);
 
-    final suffixIconColor = theme.brightness == Brightness.dark
-        ? Colors.grey.shade700
-        : Colors.grey.shade500;
-    final prefixIconColor = theme.brightness == Brightness.dark
-        ? Colors.grey.shade500
-        : Colors.grey.shade800;
+    final radius = BorderRadius.circular(borderRadius ?? AppRadius.xsPlus);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
       children: [
+        /// Top Label
         if (topLabel != null) ...[
-          Text(topLabel!, style: Theme.of(context).textTheme.bodyMedium),
+          Text(
+            topLabel!,
+            style: theme.textTheme.bodySmall?.copyWith(
+              fontWeight: FontWeight.w400,
+            ),
+          ),
+
           const SizedBox(height: AppSpacing.xs),
         ],
 
-        TextFormField(
-          controller: controller,
-          onChanged: onChanged,
-          onFieldSubmitted: onSubmitted,
-          onTap: onTap,
-          readOnly: readOnly, // ✅ important
-          keyboardType: keyboardType,
-          focusNode: focusNode,
-          textInputAction: textInputAction,
-          obscureText: obscureText,
-          maxLines: maxLines,
-          inputFormatters: inputFormatters,
-          style: Theme.of(context).textTheme.headlineSmall!.copyWith(
-            fontWeight: FontWeight.w600,
-          ),
-          decoration: InputDecoration(
-            constraints: BoxConstraints(
-              minHeight: height ?? 42,
-              maxHeight: height ?? 42,
+        /// TextField
+        SizedBox(
+          height: height ?? 44,
+          child: TextFormField(
+            controller: controller,
+            focusNode: focusNode,
+            keyboardType: keyboardType,
+            textInputAction: textInputAction,
+            obscureText: obscureText,
+            readOnly: readOnly,
+            maxLines: maxLines,
+            inputFormatters: inputFormatters,
+            onChanged: onChanged,
+            onFieldSubmitted: onSubmitted,
+            onTap: onTap,
+            onTapOutside: (_) {
+              FocusManager.instance.primaryFocus?.unfocus();
+            },
+            cursorColor: prefixIconColor,
+
+            style: theme.textTheme.bodyMedium?.copyWith(
+              fontWeight: FontWeight.w400,
+              fontSize: 13.5,
             ),
-            hintText: hintText,
-            hintStyle: Theme.of(context).textTheme.bodyMedium!.copyWith(
-              color: Colors.grey.shade700,
-            ),
-            prefixIcon: prefixIcon != null
-                ? Icon(
-                    prefixIcon,
-                    size: AppIconSize.iconXl,
-                    color: prefixIconColor
-                  )
-                : null,
-            suffixIcon: suffixIcon != null
-                ? Icon(
-                    suffixIcon,
-                    size: AppIconSize.iconXl,
-                    color: suffixIconColor,
-                  )
-                : null,
 
-            filled: true,
-            fillColor: fillColor,
+            decoration: InputDecoration(
+              isDense: true,
 
-            contentPadding: AppPadding.textFieldContentPadding,
-
-            errorText: null,
-            errorStyle: const TextStyle(height: 0), // hide space
-            border: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(
-                borderRadius ?? AppSpacing.xs,
+              hintText: hintText,
+              hintStyle: theme.textTheme.bodyMedium?.copyWith(
+                color: txtFieldHintTxtColor,
+                fontWeight: FontWeight.w400,
               ),
-              borderSide: BorderSide.none,
-            ),
 
-            errorBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(
-                borderRadius ?? AppSpacing.xs,
+              /// Prefix Icon
+              prefixIcon: prefixIcon != null
+                  ? Padding(
+                      padding: const EdgeInsets.only(
+                        left: AppSpacing.sm,
+                        right: AppSpacing.xs,
+                      ),
+                      child: Icon(
+                        prefixIcon,
+                        size: AppIconSize.iconLg + 1,
+                        color: prefixIconColor,
+                      ),
+                    )
+                  : null,
+
+              prefixIconConstraints: const BoxConstraints(
+                minWidth: 25,
+                minHeight: 45,
               ),
-              borderSide: const BorderSide(color: AppColors.error),
+
+              /// Suffix Icon
+              suffixIcon: suffixIcon != null
+                  ? GestureDetector(
+                      onTap: onSuffixIconTap,
+                      child: Icon(
+                        suffixIcon,
+                        size: AppIconSize.iconXl,
+                        color: suffixIconColor,
+                      ),
+                    )
+                  : null,
+
+              filled: true,
+              fillColor: fillColor,
+
+              contentPadding: AppPadding.textFieldContentPadding,
+
+              /// Prevent internal error layout rebuilds
+              errorText: null,
+              errorStyle: const TextStyle(height: 0, fontSize: 0),
+
+              border: OutlineInputBorder(
+                borderRadius: radius,
+                borderSide: showBorder
+                    ? const BorderSide(color: Colors.black54, width: 1)
+                    : BorderSide.none,
+              ),
+
+              enabledBorder: OutlineInputBorder(
+                borderRadius: radius,
+                borderSide: showBorder
+                    ? const BorderSide(color: Colors.black54, width: 1)
+                    : BorderSide.none,
+              ),
+
+              focusedBorder: OutlineInputBorder(
+                borderRadius: radius,
+                borderSide: showBorder
+                    ? BorderSide(color: prefixIconColor, width: 1.2)
+                    : BorderSide.none,
+              ),
             ),
           ),
         ),
 
+        /// External Error Text
         if (errorText != null) ...[
           const SizedBox(height: AppSpacing.xs),
+
           Padding(
             padding: AppPadding.horizontalxs,
-            child: StaggeredSlideFade(
-              delay: 0 * AppMotion.staggerUnit,
-              child: Text(
-                errorText!,
-                style: Theme.of(context).textTheme.bodyMedium!.copyWith(
-                  color: AppColors.error,
-                  fontWeight: FontWeight.normal,
-                ),
+            child: Text(
+              errorText!,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+
+              style: theme.textTheme.labelSmall?.copyWith(
+                color: AppColors.error,
+                fontWeight: FontWeight.normal,
               ),
             ),
           ),

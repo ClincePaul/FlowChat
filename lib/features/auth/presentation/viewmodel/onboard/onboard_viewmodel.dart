@@ -3,12 +3,10 @@ import 'package:flowchat/core/state/core/core_providers.dart';
 import 'package:flowchat/features/auth/presentation/viewmodel/onboard/onboard_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 import 'package:flowchat/core/constants/app_urls.dart';
 import 'package:flowchat/core/errors/app_error.dart';
 import 'package:flowchat/core/errors/exception_mapper.dart';
 import 'package:flowchat/core/shared/domain/service/url_service.dart';
-import 'package:flowchat/routes/route_paths.dart';
 import 'package:flowchat/theme/animations/app_motion.dart';
 
 class OnboardingViewModel extends Notifier<OnboardingState> {
@@ -89,7 +87,4 @@ class OnboardingViewModel extends Notifier<OnboardingState> {
     }
   }
 
-  void onAgree(BuildContext context) {
-    context.go(RoutePaths.signup);
-  }
 }

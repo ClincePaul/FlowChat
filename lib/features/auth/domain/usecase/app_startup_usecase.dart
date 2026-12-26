@@ -6,6 +6,6 @@ class AppStartupUseCase {
 
     // TEMP: Always go to dashboard
     // Later: Add real logic (auth + first time)
-    return StartupRoute.onboarding;
+    return  StartupRoute.onboarding;
   }
 }

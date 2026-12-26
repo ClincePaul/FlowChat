@@ -1,3 +1,4 @@
+import 'package:flowchat/theme/app_widgets_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flowchat/theme/base/app_radius.dart';
 import 'package:flowchat/theme/base/app_spacing.dart';
@@ -12,7 +13,7 @@ class BottomSheetDragHandle extends StatelessWidget {
       height: 4,
       margin: const EdgeInsets.only(bottom: AppSpacing.md),
       decoration: BoxDecoration(
-        color: Colors.grey,
+        color: AppThemeColors.audioPlayerInActivelineColor(context),
         borderRadius: BorderRadius.circular(AppRadius.sm),
       ),
     );

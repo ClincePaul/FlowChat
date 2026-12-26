@@ -43,15 +43,34 @@ dependencies:
   get_it: ^9.2.1
   connectivity_plus: ^7.0.0
   awesome_snackbar_content: ^0.1.8
-  material_design_icons_flutter: ^7.0.7296
   flutter_animate: ^4.5.2
-  google_fonts: ^8.0.2
   country_picker: ^2.0.27
   image_picker: ^1.2.1
   flutter_image_compress: ^2.4.0
   path_provider: ^2.1.5
   path: ^1.9.1
   file_picker: ^11.0.2
+  sleek_circular_slider: ^2.1.0
+  animations: ^2.2.0
+  vibration: ^3.2.0
+  share_plus: ^12.0.2
+  clipboard: ^3.0.9
+  wallpaper_manager_flutter: ^1.0.1
+  google_mlkit_text_recognition: ^0.17.1
+  http: ^1.6.0
+  flutter_tts: ^4.2.5
+  uuid: ^4.6.0
+  shimmer: ^4.0.0
+  open_filex: ^4.7.0
+  just_audio: ^0.10.6
+  ffmpeg_kit_flutter_new_audio: ^2.5.2
+  permission_handler: ^11.4.0
+  record: ^7.1.1
+  image: ^4.12.0
+  pdfrx: ^2.4.8
+  sound_library: ^2.2.0
+  archive: ^4.7.1
+  pdf: ^3.11.3
   #firebase_core: ^4.5.0
   #firebase_auth: ^6.2.0
 
@@ -78,8 +97,9 @@ flutter:
     - assets/images/app/
     - assets/images/onboard/
     - assets/images/auth/
+    - assets/images/edit/
     - assets/animations/
-
+    - assets/sounds/
     
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

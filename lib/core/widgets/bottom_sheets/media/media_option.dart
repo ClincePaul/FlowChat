@@ -21,28 +21,26 @@ class MediaOption extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-
     return InkWell(
       onTap: onTap,
       child: Column(
         children: [
           Container(
-            padding: AppPadding.md,
+            padding: AppPadding.sm,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               border: Border.all(
-                color: isDark ? iconColor.withValues(alpha: 0.3) : iconColor.withValues(alpha: 0.3),
+                color: iconColor.withValues(alpha: 0.3),
               ),
             ),
             child: RepaintBoundary(
               child: StaggeredRotateFadeScale(
-                delay: 1 * AppMotion.staggerUnit,
+                delay: 2 * AppMotion.staggerUnit,
                 child: Icon(icon, size: AppIconSize.iconxxl , color:iconColor)),
             ),
           ),
           const SizedBox(height: AppSpacing.xxs),
-          Text(label, style: Theme.of(context).textTheme.bodySmall),
+          Text(label, style: Theme.of(context).textTheme.bodySmall!.copyWith(fontWeight: FontWeight.normal)),
         ],
       ),
     );

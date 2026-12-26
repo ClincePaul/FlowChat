@@ -1,6 +1,5 @@
 import 'package:flowchat/theme/base/app_colors.dart';
 import 'package:flutter/material.dart';
-import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import 'media_action.dart';
 
 class MediaActionConfig {
@@ -21,18 +20,13 @@ class MediaActionConfig {
     label: "View",
     iconColor: AppColors.view,
   ),
-  MediaAction.edit: MediaActionConfig(
-    icon: MdiIcons.imageEdit,
-    label: "Edit",
-    iconColor: AppColors.edit,
-  ),
-  MediaAction.change: MediaActionConfig(
-    icon: MdiIcons.imagePlus,
+  MediaAction.change: const MediaActionConfig(
+    icon: Icons.move_down,//MdiIcons.imagePlus,
     label: "Change",
     iconColor: AppColors.gallery,
   ),
-  MediaAction.remove: MediaActionConfig(
-    icon: MdiIcons.imageRemove,
+  MediaAction.remove: const MediaActionConfig(
+    icon:  Icons.delete, //MdiIcons.imageRemove,
     label: "Remove",
     iconColor: AppColors.remove,
   ),

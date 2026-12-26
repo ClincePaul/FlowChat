@@ -16,14 +16,11 @@ class StaggeredRotateFadeScale extends StatefulWidget {
       _StaggeredRotateFadeScaleState();
 }
 
-class _StaggeredRotateFadeScaleState
-    extends State<StaggeredRotateFadeScale>
+class _StaggeredRotateFadeScaleState extends State<StaggeredRotateFadeScale>
     with SingleTickerProviderStateMixin {
   late AnimationController controller;
 
   late Animation<double> rotationAnimation;
-  late Animation<double> fadeAnimation;
-  late Animation<double> scaleAnimation;
 
   @override
   void initState() {
@@ -31,7 +28,7 @@ class _StaggeredRotateFadeScaleState
 
     controller = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 800),
+      duration: AppMotion.ultraSlow,
     );
 
     final curved = CurvedAnimation(
@@ -39,23 +36,7 @@ class _StaggeredRotateFadeScaleState
       curve: AppMotion.enter, // keep consistency across app
     );
 
-    // 🔁 360° rotation
-    rotationAnimation = Tween<double>(
-      begin: 0,
-      end: 1,
-    ).animate(curved);
-
-    // 🌫 Fade in
-    fadeAnimation = Tween<double>(
-      begin: 0,
-      end: 1,
-    ).animate(curved);
-
-    // 🔍 Slight pop effect
-    scaleAnimation = Tween<double>(
-      begin: 0.8, // starts slightly smaller
-      end: 1,
-    ).animate(curved);
+    rotationAnimation = Tween<double>(begin: 0.5, end: 1).animate(curved);
 
     Future.delayed(Duration(milliseconds: widget.delay), () {
       if (mounted) controller.forward(); // run once
@@ -70,15 +51,6 @@ class _StaggeredRotateFadeScaleState
 
   @override
   Widget build(BuildContext context) {
-    return FadeTransition(
-      opacity: fadeAnimation,
-      child: RotationTransition(
-        turns: rotationAnimation,
-        child: ScaleTransition(
-          scale: scaleAnimation,
-          child: widget.child,
-        ),
-      ),
-    );
+    return RotationTransition(turns: rotationAnimation, child: widget.child);
   }
 }

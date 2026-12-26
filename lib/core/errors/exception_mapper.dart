@@ -38,6 +38,7 @@ class ExceptionMapper {
       );
     }
 
+
     return const AppError(
       type: AppErrorType.unknown,
       messageKey: "unknown_error",

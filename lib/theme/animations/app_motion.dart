@@ -22,5 +22,5 @@ class AppMotion {
   static const Curve decelerate    = Curves.easeOutCubic; 
 
   
-  static const int staggerUnit = 80; 
+  static const int staggerUnit = 70; 
 }

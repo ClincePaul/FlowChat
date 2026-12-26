@@ -1,6 +1,11 @@
 import 'package:flowchat/core/widgets/app_status_banner/app_status_banner_widget.dart';
 import 'package:flutter/material.dart';
 
+enum AppStatusBannerPosition {
+  top,
+  down,
+}
+
 class AppStatusBanner {
   static OverlayEntry? _currentEntry;
 
@@ -9,6 +14,9 @@ class AppStatusBanner {
     required String message,
     required IconData icon,
     Duration duration = const Duration(seconds: 3),
+    AppStatusBannerPosition position = AppStatusBannerPosition.top,
+    String? actionButtonNmae,
+    VoidCallback? onActionButtonClicked,
   }) {
     final overlay = Overlay.of(context);
 
@@ -22,6 +30,9 @@ class AppStatusBanner {
         screenHeight: screenHeight,
         message: message,
         icon: icon,
+        position: position,
+        onActionButtonClicked:onActionButtonClicked,
+        actionButtonNmae: actionButtonNmae, 
       ),
     );
 
@@ -37,3 +48,4 @@ class AppStatusBanner {
     });
   }
 }
+
