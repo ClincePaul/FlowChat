@@ -1,7 +1,7 @@
 import 'package:flowchat/core/utils/tr.dart';
 import 'package:flowchat/features/media/image_editor/presentation/providers/media_edit_providers.dart';
 import 'package:flowchat/features/media/image_editor/presentation/widgets/edit/edit_action/tools/tune/tune_tool_item.dart';
-import 'package:flowchat/theme/App_widgets_theme.dart';
+import 'package:flowchat/theme/app_widgets_theme.dart';
 import 'package:flowchat/theme/base/app_spacing.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
