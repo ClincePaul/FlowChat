@@ -1,6 +1,8 @@
 <h1 align="left">
   FlowChat
-  <img align="right" src="https://img.shields.io/badge/Copyright-Protected-red?style=flat" />
+  <a href="https://github.com/ClincePaul/FlowChat/blob/main/screenshots/LICENSE/LICENSE.txt">
+    <img align="right" src="https://img.shields.io/badge/Copyright-Protected-red?style=flat" />
+  </a>
   <img align="right" src="https://img.shields.io/badge/Active%20Development-FF9800?style=flat" />
 </h1>
 
