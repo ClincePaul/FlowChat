@@ -213,19 +213,6 @@ FlowChat/
 │   │   │       ├── viewmodel/
 │   │   │       └── local_widgets/
 │   │   │
-│   │   ├── onboarding/
-│   │   │   ├── data/
-│   │   │   │   ├── models/
-│   │   │   │   ├── datasources/
-│   │   │   │   └── repositories/
-│   │   │   ├── domain/
-│   │   │   │   ├── entities/
-│   │   │   │   ├── repositories/
-│   │   │   │   └── usecases/
-│   │   │   └── presentation/
-│   │   │       ├── view/
-│   │   │       ├── viewmodel/
-│   │   │       └── local_widgets/
 │   │   │
 │   │   ├── messaging/
 │   │   │   ├── data/
@@ -244,79 +231,44 @@ FlowChat/
 │   │   │
 │   │   ├── groups/
 │   │   │   ├── data/
-│   │   │   │   ├── models/
-│   │   │   │   ├── datasources/
-│   │   │   │   └── repositories/
+│   │   │   │ 
 │   │   │   ├── domain/
-│   │   │   │   ├── entities/
-│   │   │   │   ├── params/
-│   │   │   │   ├── repositories/
-│   │   │   │   └── usecases/
+│   │   │   │ 
 │   │   │   └── presentation/
-│   │   │       ├── view/
-│   │   │       ├── viewmodel/
-│   │   │       └── local_widgets/
 │   │   │
+│   │   │   
 │   │   ├── calls/
 │   │   │   ├── data/
-│   │   │   │   ├── models/
-│   │   │   │   ├── datasources/
-│   │   │   │   └── repositories/
+│   │   │   │ 
 │   │   │   ├── domain/
-│   │   │   │   ├── entities/
-│   │   │   │   ├── params/
-│   │   │   │   ├── repositories/
-│   │   │   │   └── usecases/
+│   │   │   │ 
 │   │   │   └── presentation/
-│   │   │       ├── view/
-│   │   │       ├── viewmodel/
-│   │   │       └── local_widgets/
+│   │   │   
 │   │   │
 │   │   ├── meetings/
 │   │   │   ├── data/
-│   │   │   │   ├── models/
-│   │   │   │   ├── datasources/
-│   │   │   │   └── repositories/
+│   │   │   │ 
 │   │   │   ├── domain/
-│   │   │   │   ├── entities/
-│   │   │   │   ├── params/
-│   │   │   │   ├── repositories/
-│   │   │   │   └── usecases/
+│   │   │   │ 
 │   │   │   └── presentation/
-│   │   │       ├── view/
-│   │   │       ├── viewmodel/
-│   │   │       └── local_widgets/
 │   │   │
+│   │   │   
 │   │   ├── storage/
 │   │   │   ├── data/
-│   │   │   │   ├── models/
-│   │   │   │   ├── datasources/
-│   │   │   │   └── repositories/
+│   │   │   │ 
 │   │   │   ├── domain/
-│   │   │   │   ├── entities/
-│   │   │   │   ├── params/
-│   │   │   │   ├── repositories/
-│   │   │   │   └── usecases/
+│   │   │   │ 
 │   │   │   └── presentation/
-│   │   │       ├── view/
-│   │   │       ├── viewmodel/
-│   │   │       └── local_widgets/
+│   │   │   
 │   │   │
 │   │   ├── media_viewers_and_editor/
 │   │   │   ├── data/
-│   │   │   │   ├── models/
-│   │   │   │   ├── datasources/
-│   │   │   │   └── repositories/
+│   │   │   │ 
 │   │   │   ├── domain/
-│   │   │   │   ├── entities/
-│   │   │   │   ├── params/
-│   │   │   │   ├── repositories/
-│   │   │   │   └── usecases/
+│   │   │   │ 
 │   │   │   └── presentation/
-│   │   │       ├── view/
-│   │   │       ├── viewmodel/
-│   │   │       └── local_widgets/
 │   │   │
+│   │   │   
 │   │   └── settings/
 │   │       ├── data/
 │   │       │   ├── models/
