@@ -1,1 +1,14 @@
 
+Copyright (c) 2026 Clince Paul.
+
+ALL RIGHTS RESERVED.
+
+The original source code and project-specific materials in this repository are protected by copyright.
+
+This repository is publicly available for viewing, portfolio evaluation, educational review, and recruitment purposes only.
+
+No permission is granted to reproduce, redistribute, modify, sublicense, or commercially use the original source code without prior written permission from the copyright owner.
+
+Third-party libraries, packages, frameworks, and assets remain subject to their respective licenses.
+
+Unauthorized use of the original work is prohibited.
