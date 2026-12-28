@@ -461,9 +461,9 @@ flutter run
 ---
 ---
 <p align="center">
-&#x20; <strong>FlowChat</strong>
-&#x20; <br/>
-&#x20; Bringing communication and productivity together.
-&#x20; <br/>
-&#x20; Made with Flutter 
+  <strong><small>FlowChat</small></strong>
+  <br/>
+  <small>Bringing communication and productivity together.</small>
+  <br/>
+  <small>Made with Flutter</small>
 </p>
