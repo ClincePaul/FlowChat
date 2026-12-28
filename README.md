@@ -441,24 +441,31 @@ flutter run
 ---
 ---
 
-## Copyright & Usage Restrictions
+---
 
-Copyright © 2026 Clince Paul. All Rights Reserved.
+<h2>Copyright</h2>
 
-FlowChat is an independently developed software project. The original source code, application architecture, implementations, and project-specific materials are the intellectual property of Clince Paul, except for third-party components governed by their respective licenses.
+<p style="color: red;">
+  <strong>Copyright © 2026 Clince Paul. All Rights Reserved.</strong>
+</p>
 
-**Permitted Use**
-- Viewing the repository for portfolio evaluation, educational review, and recruitment purposes is permitted.
+<p>
+  The original source code and project-specific materials in this repository are protected by copyright.
+</p>
 
-**Restricted Use**
-- Unauthorized copying, redistribution, modification, republishing, or commercial use of the original source code is prohibited.
-- Reusing or presenting this project's original implementations as your own work is not permitted without prior written permission.
-- No general license or permission to reuse the original source code is granted through this repository.
+<p>
+  This repository is publicly available for viewing, portfolio evaluation, educational review, and recruitment purposes.
+</p>
 
-For permissions or licensing inquiries, please contact the repository owner.
+<p style="color: red;">
+  <strong>
+    No permission is granted to reproduce, redistribute, modify, or commercially use the original source code without prior written permission from the copyright owner.
+  </strong>
+</p>
 
-**All Rights Reserved.**
-
+<p>
+  Third-party libraries, packages, and assets remain subject to their respective licenses.
+</p>
 ---
 ---
 <p align="center">
