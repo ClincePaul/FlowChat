@@ -441,8 +441,6 @@ flutter run
 ---
 ---
 
----
-
 ## Copyright
 
 > [!CAUTION]
