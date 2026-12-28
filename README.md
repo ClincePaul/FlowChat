@@ -459,7 +459,8 @@ For permissions or licensing inquiries, please contact the repository owner.
 
 **All Rights Reserved.**
 
-
+---
+---
 <p align="center">
 &#x20; <strong>FlowChat</strong>
 &#x20; <br/>
