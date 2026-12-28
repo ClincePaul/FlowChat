@@ -214,6 +214,7 @@ FlowChat/
 │   │   │       └── local_widgets/
 │   │   │
 │   │   │
+│   │   │   
 │   │   ├── messaging/
 │   │   │   ├── data/
 │   │   │   │   ├── models/
@@ -229,6 +230,8 @@ FlowChat/
 │   │   │       ├── viewmodel/
 │   │   │       └── local_widgets/
 │   │   │
+│   │   │   
+│   │   │   
 │   │   ├── groups/
 │   │   │   ├── data/
 │   │   │   │ 
@@ -236,6 +239,7 @@ FlowChat/
 │   │   │   │ 
 │   │   │   └── presentation/
 │   │   │
+│   │   │ 
 │   │   │   
 │   │   ├── calls/
 │   │   │   ├── data/
@@ -245,6 +249,7 @@ FlowChat/
 │   │   │   └── presentation/
 │   │   │   
 │   │   │
+│   │   │   
 │   │   ├── meetings/
 │   │   │   ├── data/
 │   │   │   │ 
@@ -252,6 +257,7 @@ FlowChat/
 │   │   │   │ 
 │   │   │   └── presentation/
 │   │   │
+│   │   │ 
 │   │   │   
 │   │   ├── storage/
 │   │   │   ├── data/
@@ -261,6 +267,7 @@ FlowChat/
 │   │   │   └── presentation/
 │   │   │   
 │   │   │
+│   │   │   
 │   │   ├── media_viewers_and_editor/
 │   │   │   ├── data/
 │   │   │   │ 
@@ -268,6 +275,7 @@ FlowChat/
 │   │   │   │ 
 │   │   │   └── presentation/
 │   │   │
+│   │   │   
 │   │   │   
 │   │   └── settings/
 │   │       ├── data/
