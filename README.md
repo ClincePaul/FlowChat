@@ -443,29 +443,20 @@ flutter run
 
 ---
 
-<h2>Copyright</h2>
+## Copyright
 
-<p style="color: red;">
-  <strong>Copyright © 2026 Clince Paul. All Rights Reserved.</strong>
-</p>
+> [!CAUTION]
+> **Copyright © 2026 Clince Paul. All Rights Reserved.**
+>
+> The original source code and project-specific materials in this repository are protected by copyright.
+>
+> This repository is publicly available for viewing, portfolio evaluation, educational review, and recruitment purposes.
+>
+> **No permission is granted to reproduce, redistribute, modify, or commercially use the original source code without prior written permission from the copyright owner.**
+>
+> Third-party libraries, packages, and assets remain subject to their respective licenses.
+>
 
-<p>
-  The original source code and project-specific materials in this repository are protected by copyright.
-</p>
-
-<p>
-  This repository is publicly available for viewing, portfolio evaluation, educational review, and recruitment purposes.
-</p>
-
-<p style="color: red;">
-  <strong>
-    No permission is granted to reproduce, redistribute, modify, or commercially use the original source code without prior written permission from the copyright owner.
-  </strong>
-</p>
-
-<p>
-  Third-party libraries, packages, and assets remain subject to their respective licenses.
-</p>
 ---
 ---
 <p align="center">
